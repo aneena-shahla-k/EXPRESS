@@ -1,0 +1,388 @@
+/* AdminDashboard.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.admin-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #f4f4f5 0%,
+    #fafafa 50%,
+    #e4e4e7 100%
+  );
+  font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+
+.admin-navbar {
+  width: 100%;
+  padding: 18px 40px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid #e4e4e7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #18181b;
+  letter-spacing: -0.5px;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #52525b;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+  color: #18181b;
+  transform: translateY(-1px);
+}
+
+/* Container */
+
+.dashboard-container {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* Card */
+
+.admin-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid #e4e4e7;
+  border-radius: 28px;
+  padding: 40px 34px;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.05),
+    0 1px 2px rgba(0, 0, 0, 0.03);
+  animation: fadeIn 0.5s ease;
+}
+
+.card-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #18181b;
+  margin-bottom: 10px;
+}
+
+.card-subtitle {
+  color: #71717a;
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+}
+
+/* Message */
+
+.message-box {
+  background: #f4f4f5;
+  border: 1px solid #e4e4e7;
+  color: #27272a;
+  padding: 12px;
+  border-radius: 14px;
+  text-align: center;
+  font-size: 0.92rem;
+  margin-bottom: 22px;
+  font-weight: 500;
+}
+
+/* Form */
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #3f3f46;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d4d4d8;
+  border-radius: 14px;
+  background: white;
+  font-size: 0.95rem;
+  color: #18181b;
+  transition: all 0.3s ease;
+  resize: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #18181b;
+  box-shadow: 0 0 0 4px rgba(24, 24, 27, 0.08);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #a1a1aa;
+}
+
+/* Button */
+
+.publish-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 16px;
+  background: #18181b;
+  color: white;
+  font-size: 0.96rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.publish-btn:hover {
+  background: #27272a;
+  transform: translateY(-2px);
+}
+
+.publish-btn:active {
+  transform: scale(0.98);
+}
+
+/* File Upload */
+
+.form-group input[type="file"] {
+  padding: 12px;
+  background: white;
+  cursor: pointer;
+}
+
+.form-group input[type="file"]::file-selector-button {
+  border: none;
+  background: #18181b;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-group input[type="file"]::file-selector-button:hover {
+  background: #27272a;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .admin-navbar {
+    padding: 16px 20px;
+  }
+
+  .admin-logo {
+    font-size: 1.1rem;
+  }
+
+  .admin-card {
+    padding: 30px 22px;
+    border-radius: 22px;
+  }
+
+  .card-title {
+    font-size: 1.4rem;
+  }
+
+}
+
+/* Navigation Tabs Styling */
+.dashboard-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: 2rem;
+  flex: 1;
+}
+
+.tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn:hover {
+  color: #111827;
+  background-color: #f3f4f6;
+}
+
+.tab-btn.active {
+  color: #111827;
+  background-color: #e5e7eb;
+  font-weight: 600;
+}
+
+/* Orders Layout Adjustments */
+.admin-orders-section {
+  width: 100%;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.no-orders-msg {
+  color: #9ca3af;
+  text-align: center;
+  padding: 3rem 0;
+}
+
+/* Responsive Table Wrapper */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 1.5rem;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.orders-table th {
+  background-color: #f9fafb;
+  color: #4b5563;
+  font-weight: 600;
+  padding: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.orders-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+/* Cell Elements Styling */
+.order-id {
+  font-family: monospace;
+  font-weight: bold;
+  color: #374151;
+}
+
+.customer-name {
+  font-weight: 500;
+  color: #111827;
+}
+
+.customer-email {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.purchased-item-row {
+  font-size: 0.9rem;
+  color: #374151;
+  margin-bottom: 0.25rem;
+}
+
+.item-qty-lbl {
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.final-total {
+  font-weight: 600;
+  color: #111827;
+}
+
+.summary-discount-lbl {
+  font-size: 0.75rem;
+  color: #166534;
+  background-color: #f0fdf4;
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+}
+
+.admin-coupon-badge {
+  background-color: #eff6ff;
+  color: #2563eb;
+  border: 1px dashed #bfdbfe;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.no-coupon-lbl {
+  color: #d1d5db;
+}
+
+/* Order Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status-badge.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.completed, .status-badge.delivered {
+  background-color: #dcfce7;
+  color: #166534;
+}
